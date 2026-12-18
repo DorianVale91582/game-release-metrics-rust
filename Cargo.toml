@@ -1,0 +1,11 @@
+[package]
+name = "game-metrics-service"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+path = "src/metrics_reporter.rs"
+
+[[bin]]
+name = "game-metrics-service"
+path = "src/main.rs"
